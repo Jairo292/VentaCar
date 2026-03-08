@@ -1,0 +1,31 @@
+# Sistema
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Entornos
+.env
+
+# Logs
+logs/
+*.log
+
+# Build / Distribución
+dist/
+build/
+
+# Otros
+*.sln.docstates
